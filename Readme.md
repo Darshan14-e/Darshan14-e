@@ -116,7 +116,5 @@ customer behavior, and key performance indicators.
 - LinkedIn: [Darshan E](https://www.linkedin.com/in/darshan14-e/)
 - GitHub: [@Darshan14-e](https://github.com/Darshan14-e)
 
----
-
 > I enjoy finding the story behind the numbers and building
 > data solutions that are accurate, explainable, and useful.
