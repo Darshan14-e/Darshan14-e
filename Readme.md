@@ -1,6 +1,6 @@
 <div align="center">
 
-# Darshan
+# Darshan E
 
 **I find where the money, time and stock go, and what to change first.**
 
@@ -36,7 +36,7 @@ I'm a Data Science graduate (B.E. CSE, Bangalore Institute of Technology, 2026).
 
 ---
 
-## ▲ Featured case studies
+## Featured case studies
 
 | | Project | Question | Headline result |
 |---|---|---|---|
@@ -170,7 +170,7 @@ Only the margin totals are public. Per-order costs, retention and each bet's eff
 
 ---
 
-## ▲ Skills
+## Skills
 
 | | |
 |---|---|
@@ -183,7 +183,7 @@ Only the margin totals are public. Per-order costs, retention and each bet's eff
 
 ---
 
-## ▲ Background
+## Background
 
 | | |
 |---|---|
@@ -194,13 +194,13 @@ Only the margin totals are public. Per-order costs, retention and each bet's eff
 
 ---
 
-## ▲ Roles I'm targeting
+## Roles I'm targeting
 
 `Data Analyst` `Business Analyst` `Operations Associate` `Supply Chain Analyst` `Data Operations` `Business Operations`
 
 ---
 
-## ▲ Currently
+## Currently
 
 - Building a Power BI dashboard for the order-fulfilment project
 - Going deeper on advanced SQL
@@ -210,7 +210,7 @@ Only the margin totals are public. Per-order costs, retention and each bet's eff
 
 <div align="center">
 
-## ▲ Let's talk
+## Let's talk
 
 I'm open to analyst, operations and supply chain roles in India.
 
