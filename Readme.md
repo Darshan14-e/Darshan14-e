@@ -8,7 +8,7 @@ Data Analyst · Business Analyst · Operations & Supply Chain Analytics
 
 <br>
 
-![Open to work](https://img.shields.io/badge/OPEN_TO_WORK-India-000000?style=for-the-badge&labelColor=000000&color=3ddc84)
+![Open to work](https://img.shields.io/badge/OPEN_TO_WORK-India-000000?style=for-the-badge&labelColor=000000&color=000000)
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-000000?style=for-the-badge&logo=powerbi&logoColor=white)
